@@ -135,3 +135,5 @@ export default defineConfig([
 ### Minor documentation update - 2026-12-09
 
 ### Minor documentation update - 2026-12-22
+
+### Minor documentation update - 2026-12-25
