@@ -30,3 +30,4 @@ export const Footer = () => {
         </footer>
     );
 };
+// TODO: future optimization 2026-12-28
